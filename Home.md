@@ -1,3 +1,3 @@
 Welcome to the fpga_training wiki!
 
-* [Hardware overview]()
+* [Hardware overview](https://github.com/byates/fpga_training/wiki/Hardware-overview)
